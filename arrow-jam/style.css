@@ -1,0 +1,46 @@
+/* Arrow Jam pages: the game's soft pastel look. */
+:root {
+  --ink: #4a4063;
+  --muted: #7a7091;
+  --mint: #a8e6cf;
+  --sky: #a2d2ff;
+  --card: rgba(255, 255, 255, 0.72);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: linear-gradient(170deg, #fdf6ec 0%, #f1e6fb 100%) fixed;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+.card {
+  background: var(--card);
+  border-radius: 28px;
+  padding: 32px clamp(20px, 5vw, 44px);
+  box-shadow: 0 10px 30px rgba(64, 51, 89, 0.08);
+}
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+.subtitle { color: var(--muted); margin: 0 0 24px; }
+a { color: #3f6e99; }
+ul { padding-left: 1.3em; }
+li { margin: 4px 0; }
+.tiles { display: flex; gap: 10px; margin-bottom: 20px; }
+.tiles span {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: grid; place-items: center;
+  font-weight: 700; font-size: 1.4rem; color: rgba(0, 0, 0, 0.45);
+}
+.button {
+  display: inline-block; margin-top: 8px; padding: 12px 24px;
+  border-radius: 18px; background: var(--mint); color: var(--ink);
+  font-weight: 600; text-decoration: none;
+}
+footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 24px; }
